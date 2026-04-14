@@ -1,0 +1,31 @@
+version: "3.1"
+
+stories:
+- story: farmer checks everything
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_temperature
+  - action: utter_ask_temperature
+  - intent: ask_humidity
+  - action: utter_ask_humidity
+  - intent: ask_moisture
+  - action: utter_ask_moisture
+  - intent: ask_pump_status
+  - action: utter_ask_pump_status
+  - intent: thank_you
+  - action: utter_welcome
+
+- story: motor control path
+  steps:
+  - intent: turn_on_motor
+  - action: utter_turn_on_motor
+  - intent: turn_off_motor
+  - action: utter_turn_off_motor
+
+- story: manual choice toggle
+  steps:
+  - intent: manual_choice_on
+  - action: utter_manual_choice_on
+  - intent: manual_choice_off
+  - action: utter_manual_choice_off

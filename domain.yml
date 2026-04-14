@@ -1,0 +1,53 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - thank_you
+  - ask_temperature
+  - ask_humidity
+  - ask_moisture
+  - ask_pump_status
+  - turn_on_motor
+  - turn_off_motor
+  - manual_choice_on
+  - manual_choice_off
+  - set_manual_mode
+  - set_automatic_mode
+  - nlu_fallback
+
+responses:
+  utter_greet:
+    - text: "Hello 👨‍🌾 I am your Smart Irrigation Assistant. How can I help you?"
+  utter_goodbye:
+    - text: "Goodbye! Happy farming 🌾"
+  utter_welcome:
+    - text: "You're very welcome! 😊"
+  utter_default:
+    - text: "I'm sorry, I didn't quite understand that. 👩‍🌾 You can ask about sensors, motor control, or manual choices."
+
+  # API Triggers
+  utter_ask_temperature:
+    - text: "api:action_get_temperature"
+  utter_ask_humidity:
+    - text: "api:action_get_humidity"
+  utter_ask_moisture:
+    - text: "api:action_get_moisture"
+  utter_ask_pump_status:
+    - text: "api:action_get_pump_status"
+  utter_turn_on_motor:
+    - text: "api:action_turn_on_motor"
+  utter_turn_off_motor:
+    - text: "api:action_turn_off_motor"
+  utter_manual_choice_on:
+    - text: "api:action_manual_choice_on"
+  utter_manual_choice_off:
+    - text: "api:action_manual_choice_off"
+  utter_set_manual_mode:
+    - text: "api:action_set_manual_mode"
+  utter_set_automatic_mode:
+    - text: "api:action_set_auto_mode"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

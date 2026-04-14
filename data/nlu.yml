@@ -1,0 +1,113 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+
+- intent: goodbye
+  examples: |
+    - goodbye
+    - bye
+    - stop
+
+- intent: thank_you
+  examples: |
+    - thank you
+    - thanks
+    - tysm
+
+- intent: ask_temperature
+  examples: |
+    - get temperature
+    - what is temperature
+    - check temperature
+    - temperature?
+
+- intent: ask_moisture
+  examples: |
+    - get moisture
+    - moisture?
+    - check soil moisture
+    - what is the moisture level
+    - soil moisture status
+    -
+- intent: ask_humidity
+  examples: |
+    - what is humidity
+    - humidity ?
+    - check humidity
+    - humidity level
+
+
+- intent: ask_pump_status
+  examples: |
+    - status of pump
+    - is the irrigation on?
+    - check pump status
+    -check motor status
+    - is the pump running?
+    -is the motor running?
+
+
+- intent: turn_on_motor
+  examples: |
+    - turn on motor
+    - start the motor
+    - pls turn on motor
+    - switch on motor
+    - turn on irrigation
+    - start irrigation
+    - switch on irrigation
+    -turn on pump
+    - start pump
+    - switch on pump
+    - turn on the pump
+    - start the pump
+    - switch on the pump
+
+- intent: turn_off_motor
+  examples: |
+    - turn off motor
+    - stop the motor
+    - pls turn off motor
+    - switch off motor
+    - turn off irrigation
+    - stop irrigation
+    - switch off irrigation
+    - turn off pump
+    - stop pump
+    - switch off pump
+    - turn off the pump
+    - stop the pump
+    - switch off the pump
+
+- intent: manual_choice_on
+  examples: |
+    - manual choice on
+    - update manual choice to on
+    - turn manual choice on
+    - set manual choice on
+
+- intent: manual_choice_off
+  examples: |
+    - manual choice off
+    - update manual choice to off
+    - turn manual choice off
+    - set manual choice off
+
+- intent: set_manual_mode
+  examples: |
+    - update to manual
+    - set manual mode
+    - switch to manual
+
+- intent: set_automatic_mode
+  examples: |
+    - set to automatic
+    - enable auto mode
+    - switch to automatic
+    

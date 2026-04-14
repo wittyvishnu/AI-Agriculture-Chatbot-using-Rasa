@@ -1,0 +1,67 @@
+version: "3.1"
+
+rules:
+- rule: Handle unknown
+  steps:
+  - intent: nlu_fallback
+  - action: utter_default
+
+- rule: Greet
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Temperature
+  steps:
+  - intent: ask_temperature
+  - action: utter_ask_temperature
+
+- rule: Humidity
+  steps:
+  - intent: ask_humidity
+  - action: utter_ask_humidity
+
+- rule: Moisture
+  steps:
+  - intent: ask_moisture
+  - action: utter_ask_moisture
+
+- rule: Pump Status
+  steps:
+  - intent: ask_pump_status
+  - action: utter_ask_pump_status
+
+- rule: Motor ON
+  steps:
+  - intent: turn_on_motor
+  - action: utter_turn_on_motor
+
+- rule: Motor OFF
+  steps:
+  - intent: turn_off_motor
+  - action: utter_turn_off_motor
+
+- rule: Manual Choice ON
+  steps:
+  - intent: manual_choice_on
+  - action: utter_manual_choice_on
+
+- rule: Manual Choice OFF
+  steps:
+  - intent: manual_choice_off
+  - action: utter_manual_choice_off
+
+- rule: Set Auto Mode
+  steps:
+  - intent: set_automatic_mode
+  - action: utter_set_automatic_mode
+
+- rule: Set Manual Mode
+  steps:
+  - intent: set_manual_mode
+  - action: utter_set_manual_mode
+
+- rule: Thank you
+  steps:
+  - intent: thank_you
+  - action: utter_welcome

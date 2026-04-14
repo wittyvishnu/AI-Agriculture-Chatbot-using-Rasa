@@ -1,0 +1,79 @@
+version: "3.1"
+
+stories:
+- story: test path greet
+  steps:
+  - user: |
+      hello
+    intent: greet
+  - action: utter_greet
+
+- story: test path temperature
+  steps:
+  - user: |
+      what is temperature
+    intent: ask_temperature
+  - action: utter_ask_temperature
+
+- story: test path humidity
+  steps:
+  - user: |
+      humidity level ?
+    intent: ask_humidity
+  - action: utter_ask_humidity
+
+- story: test path moisture
+  steps:
+  - user: |
+      get moisture
+    intent: ask_moisture
+  - action: utter_ask_moisture
+
+- story: test path motor control on
+  steps:
+  - user: |
+      turn on motor
+    intent: turn_on_motor
+  - action: utter_turn_on_motor
+
+- story: test path motor control off
+  steps:
+  - user: |
+      turn off motor
+    intent: turn_off_motor
+  - action: utter_turn_off_motor
+
+- story: test path manual choice on
+  steps:
+  - user: |
+      update manual choice to on
+    intent: manual_choice_on
+  - action: utter_manual_choice_on
+
+- story: test path update to manual mode
+  steps:
+  - user: |
+      update to manual
+    intent: set_manual_mode
+  - action: utter_set_manual_mode
+
+- story: test path fallback for unknown
+  steps:
+  - user: |
+      did you chatgpt
+    intent: nlu_fallback
+  - action: utter_default
+
+- story: test path thank you
+  steps:
+  - user: |
+      thanks a lot
+    intent: thank_you
+  - action: utter_welcome
+
+- story: test path goodbye
+  steps:
+  - user: |
+      good bye
+    intent: goodbye
+  - action: utter_goodbye
